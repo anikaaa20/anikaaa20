@@ -8,7 +8,7 @@
 ## 🛠️ Skills
 - Languages: Python, JavaScript, C++
 - Web: HTML, CSS, Node.js
-- Database: MySQL
+- Database: MySQL, MongoDB
 - Tools: Git, GitHub
 
 ## 📌 Projects
